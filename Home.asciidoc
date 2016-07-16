@@ -1,0 +1,4 @@
+Welcome to the OneClickPlatformInstall wiki!
+
+The actual package installers are not uploaded here into the Github repository due to their large file size. 
+Refer to the group_vars\all file to get the names of the software installer packages and download them from the internet 
